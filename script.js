@@ -1,5 +1,5 @@
 // moke api link
-const apiUrl = 'https://691a0ad69ccba073ee94b2d2.mockapi.io/phonebook'
+const apiUrl = 'https://691a0ad69ccba073ee94b2d2.mockapi.io/phonebook';
 let editID=""
 let allContactsData = []  //to store searchData
 
